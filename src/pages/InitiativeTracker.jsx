@@ -86,7 +86,7 @@ const InitiativeTracker = () => {
         loadCreatureData(requestedName).then((data) => {
             const newCreature = {
                 type: data?.name || "",
-                init: Math.floor(Math.random() * 10) + 1 + abilityScoreModifier(data?.dex),
+                init: Math.floor(Math.random() * 20) + 1 + abilityScoreModifier(data?.dex),
                 ac: data?.ac ? (data?.ac[0]?.ac || data?.ac[0]) : "",
                 hp: data?.hp?.average || "",
                 notes: "",
