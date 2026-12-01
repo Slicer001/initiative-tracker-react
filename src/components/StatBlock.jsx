@@ -177,7 +177,7 @@ const parseTextEntry = (entry) => {
         // RECHARGE command
         if (command === 'recharge') {
             let result = "(Recharge "
-            if (args[0] != '6') {
+            if (args[0] != null && args[0] != '6') {
                 result += String(args[0]) + "-"
             }
             result += "6)"
